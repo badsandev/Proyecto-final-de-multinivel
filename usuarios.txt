@@ -1,0 +1,3 @@
+ADMINISTRADOR|admin|admin123|0|Administrador|Sistema|1234567890|Calle Principal 123
+CLIENTE|cliente|cliente123|0|Juan|Pérez|9876543210|Avenida Central 456|juan.perez@email.com
+DOMICILIARIO|domiciliario|domi123|0|Carlos|Gómez|5555555555|Calle Secundaria 789|Motocicleta|ABC123

@@ -1,0 +1,3 @@
+ADMINISTRADOR|admin|admin123|1|Admin|Sistema|1234567890|Calle Principal
+CLIENTE|0987654321|cliente123|2|ertn|Pérez|Calle Secundaria|cliente|0987654321
+DOMICILIARIO|domi|domi123|3|Pedro|González|5555555555|Calle Tercera|Motocicleta|ABC123
